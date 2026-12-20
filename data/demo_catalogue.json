@@ -1,0 +1,150 @@
+{
+  "notice": "Fictional demo catalogue for prototype only. Not real Swiggy listings or live availability.",
+  "zones": [
+    "Central Campus Zone",
+    "North Campus Zone",
+    "South Campus Zone"
+  ],
+  "restaurants": [
+    {
+      "id": "r1",
+      "name": "Bowl Theory",
+      "cuisine": "Healthy bowls",
+      "rating": 4.5,
+      "eta_min": 25,
+      "price_band": "₹150–₹199",
+      "zone": "Central Campus Zone",
+      "tags": [
+        "Healthy",
+        "High protein"
+      ],
+      "items": [
+        {
+          "id": "m1",
+          "name": "Paneer Power Bowl",
+          "description": "Paneer, rice, greens and a tangy house dressing.",
+          "price": 179,
+          "diet": "Vegetarian",
+          "tags": [
+            "High protein",
+            "Popular"
+          ]
+        },
+        {
+          "id": "m2",
+          "name": "Chickpea Crunch Bowl",
+          "description": "Chickpeas, seasonal vegetables and lemon dressing.",
+          "price": 149,
+          "diet": "Vegan",
+          "tags": [
+            "Healthy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Campus Tiffin Co.",
+      "cuisine": "Indian meals",
+      "rating": 4.3,
+      "eta_min": 30,
+      "price_band": "₹99–₹199",
+      "zone": "North Campus Zone",
+      "tags": [
+        "Budget",
+        "Comfort food"
+      ],
+      "items": [
+        {
+          "id": "m3",
+          "name": "Rajma Rice Combo",
+          "description": "Rajma, steamed rice, salad and pickle.",
+          "price": 129,
+          "diet": "Vegetarian",
+          "tags": [
+            "Budget pick"
+          ]
+        },
+        {
+          "id": "m4",
+          "name": "Dal Tadka Meal",
+          "description": "Dal tadka, two rotis and seasonal sabzi.",
+          "price": 149,
+          "diet": "Vegetarian",
+          "tags": [
+            "Everyday meal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "Wrap Station",
+      "cuisine": "Wraps and rolls",
+      "rating": 4.2,
+      "eta_min": 20,
+      "price_band": "₹99–₹179",
+      "zone": "South Campus Zone",
+      "tags": [
+        "Quick bites"
+      ],
+      "items": [
+        {
+          "id": "m5",
+          "name": "Paneer Tikka Wrap",
+          "description": "Grilled paneer tikka, crunchy vegetables and mint sauce.",
+          "price": 139,
+          "diet": "Vegetarian",
+          "tags": [
+            "Popular"
+          ]
+        },
+        {
+          "id": "m6",
+          "name": "Grilled Chicken Wrap",
+          "description": "Grilled chicken, lettuce and smoky yoghurt dressing.",
+          "price": 169,
+          "diet": "Non-vegetarian",
+          "tags": [
+            "High protein"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "Dosa District",
+      "cuisine": "South Indian",
+      "rating": 4.4,
+      "eta_min": 25,
+      "price_band": "₹79–₹159",
+      "zone": "Central Campus Zone",
+      "tags": [
+        "Budget",
+        "Vegetarian"
+      ],
+      "items": [
+        {
+          "id": "m7",
+          "name": "Masala Dosa Combo",
+          "description": "Crisp masala dosa with sambar and chutneys.",
+          "price": 119,
+          "diet": "Vegetarian",
+          "tags": [
+            "Budget pick"
+          ]
+        },
+        {
+          "id": "m8",
+          "name": "Idli Sambar Plate",
+          "description": "Soft idlis served with sambar and chutneys.",
+          "price": 89,
+          "diet": "Vegetarian",
+          "tags": [
+            "Light meal"
+          ]
+        }
+      ]
+    }
+  ]
+}
